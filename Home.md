@@ -1,0 +1,67 @@
+Welcome to the JTango wiki!
+
+# How to resolve dependencies using maven
+
+There is no need to do anything extra - maven resolves dependencies by its own. If though there are still some problems to do that consider to add this code snippet to your `$HOME/.m2/settings.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<settings xsi:schemaLocation='http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd'
+          xmlns='http://maven.apache.org/SETTINGS/1.0.0' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'>
+    
+    <profiles>
+        <profile>
+            <repositories>
+                <repository>
+                    <snapshots>
+                        <enabled>false</enabled>
+                    </snapshots>
+                    <id>bintray-tango-controls</id>
+                    <name>bintray</name>
+                    <url>http://dl.bintray.com/tango-controls/maven</url>
+                </repository>
+            </repositories>
+            <id>bintray</id>
+        </profile>
+    </profiles>
+    <activeProfiles>
+        <activeProfile>bintray</activeProfile>
+    </activeProfiles>
+</settings>
+```
+
+This adds [Tango bintray maven repository](http://www.bintray.com/tango-controls/maven) to the maven so it can fetch dependencies from it.
+
+# How to build and install localy
+
+During the development it is useful to build and install localy. For this use the following commands:
+
+To build a package, i.e. jar: `mvn clean package`. If everything is okay you should see `SUCCESS` in the output. The resulting package will be in the target (typically `$PROJECT_ROOT/target`) directory.
+
+To install a package into a local maven repo (`$HOME/.m2/repository` by default): `mvn clean install`
+
+To build a multi module project execute the commands mentioned above in the root of the project. Each module can be build and/or installed independently, using commands mentioned above in the corresponding module directory.
+
+# How to release
+
+To perform release you must have write permission on tango-controls/REPO and your ssh key uploaded to github (profile->settings->ssh and gpg keys).
+
+First create a clean local copy of the repository: `git clone . release`. Go inside (`cd release`). Execute `mvn release:prepare`, it will ask for the release version (default is current version without __-SNAPSHOT__); tag name for the remote repository; next development version (default is release verion +1 -SNAPSHOT). In many cases  just press enter for each question.
+
+Next command will deploy the built artifacts (pom.xml, .jar, -sources.jar) to the Tango bintray maven repository. But before doing that make sure you have the following code snippet in your settings.xml (`$HOME/.m2/settings.xml`):
+
+```xml
+<servers>
+  <server>
+      <id>bintray-tango-controls</id>
+      <username>YOUR_BINTRAY_USERNAME</username>
+      <password>YOUR_BINTRAY_API_KEY</password>
+  </server>
+</servers>
+```
+
+This allows maven to upload artifacts onto bintray. For this you must be in the tango-controls organization on bintray. Api key can be found in profile->Edit Profile->API Key.
+
+Once this is checked execute `mvn release:perform`.
+
+Go up `cd ..` and synchronize your local git repo with the origin: `git pull` or the upstream in case of fork (`git pull --rebase upstream master`)
