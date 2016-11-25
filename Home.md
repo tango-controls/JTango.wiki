@@ -62,6 +62,6 @@ Next command will deploy the built artifacts (pom.xml, .jar, -sources.jar) to th
 
 This allows maven to upload artifacts onto bintray. For this you must be in the tango-controls organization on bintray. Api key can be found in profile->Edit Profile->API Key.
 
-Once this is checked execute `mvn release:perform`.
+Once this is checked execute `mvn release:perform`. This builds the jars and uploads them to bintray. The resulting jars can be found in `target/checkout/{module}/target`.
 
 Go up `cd ..` and synchronize your local git repo with the origin: `git pull` or the upstream in case of fork (`git pull --rebase upstream master`)
