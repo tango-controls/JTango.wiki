@@ -66,6 +66,9 @@ Once this is checked execute `mvn release:perform`. This builds the jars and upl
 
 Go up `cd ..` and synchronize your local git repo with the origin: `git pull` or the upstream in case of fork (`git pull --rebase upstream master`)
 
+# How to sync with maven central
+
+TODO
 
 # References
 [Performing release with GitHub, maven release plugin and bintray](http://veithen.github.io/2013/05/26/github-bintray-maven-release-plugin.html)
