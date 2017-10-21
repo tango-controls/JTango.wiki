@@ -122,7 +122,7 @@ Once JTango has been successfully released aka command line output looks like th
 [INFO] ------------------------------------------------------------------------
 ```
 
-If you want to synchronize JTango with maven central go to bintray:
+If you want to synchronize JTango with maven central go to [bintray](https://bintray.com/tango-controls/jtango):
 
 ![](images/sync_1.png)
 
