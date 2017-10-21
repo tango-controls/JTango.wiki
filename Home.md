@@ -124,7 +124,7 @@ Once JTango has been successfully released aka command line output looks like th
 
 If you want to synchronize JTango with maven central go to bintray:
 
-
+![](images/sync-1.png)
 
 # References
 [Performing release with GitHub, maven release plugin and bintray](http://veithen.github.io/2013/05/26/github-bintray-maven-release-plugin.html)
