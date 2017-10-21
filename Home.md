@@ -97,7 +97,34 @@ To correctly upload the file make sure that ${bintray.user.name} and ${bintray.u
 
 # How to sync with maven central
 
-TODO
+Once JTango has been successfully released aka command line output looks like this:
+
+```
+...
+[INFO] Cleaning up after release...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO] 
+[INFO] JTangoParent ...................................... SKIPPED
+[INFO] JavaTangoIDL ...................................... SKIPPED
+[INFO] Java common ....................................... SKIPPED
+[INFO] Java DAO .......................................... SKIPPED
+[INFO] JTango Client Lang ................................ SKIPPED
+[INFO] JTango Server ..................................... SKIPPED
+[INFO] JTango full assembly .............................. SKIPPED
+[INFO] JTango ............................................ SUCCESS [5:25.444s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 5:25.963s
+[INFO] Finished at: Sat Oct 21 18:17:32 MSK 2017
+[INFO] Final Memory: 14M/483M
+[INFO] ------------------------------------------------------------------------
+```
+
+If you want to synchronize JTango with maven central go to bintray:
+
+
 
 # References
 [Performing release with GitHub, maven release plugin and bintray](http://veithen.github.io/2013/05/26/github-bintray-maven-release-plugin.html)
