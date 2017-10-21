@@ -131,7 +131,9 @@ Iterate over each package (7 in total) and perform Maven Central:
 ![](images/sync_2.png)
 
 For this you will need to provide your sonatype user name and password. 
-To get one submit please register in sonatype JIRA: [link](https://issues.sonatype.org/browse/OSSRH-30894?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel). _Good_ response looks like this:
+To get one submit please register in sonatype JIRA: [link](https://issues.sonatype.org/browse/OSSRH-30894?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel). 
+
+The _Good_ response looks like this:
 
 ![](images/sync_3.png)
 
