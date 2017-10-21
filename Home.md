@@ -137,7 +137,7 @@ To get one submit please register in sonatype JIRA: [link](https://issues.sonaty
 
 Note that it is not mandatory to close and commit the repo (see checkbox). But do not forget to do so when the last artifact will be synchronized.
 
-After a few hours newly released artifacts will be available in maven central.
+After a few douzen of minutes newly released artifacts will be available in maven central.
 
 # References
 [Performing release with GitHub, maven release plugin and bintray](http://veithen.github.io/2013/05/26/github-bintray-maven-release-plugin.html)
