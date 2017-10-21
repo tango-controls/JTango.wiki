@@ -66,6 +66,35 @@ Once this is checked execute `mvn release:perform`. This builds the jars and upl
 
 Go up `cd ..` and synchronize your local git repo with the origin: `git pull` or the upstream in case of fork (`git pull --rebase upstream master`)
 
+## Uploading JTango fat jar
+
+JTango has a module (assembly) that aggregates all the other modules into a single fat jar.
+
+During release this fat jar is uploaded to bintray generic repo. Depending on the current branch (master VS jtango-9-lts) fat jar goes either to JTango or JTango-9-LTS packages.
+
+To correctly upload the file make sure that ${bintray.user.name} and ${bintray.user.apikey} properties are correctly resolve during deploy phase. For this add the following to your ~/.m2/settings.xml
+
+```xml
+<activeProfiles>
+        <activeProfile>bintray</activeProfile>
+    </activeProfiles>
+<profiles>
+        <profile>
+            <id>bintray</id>
+            <activation>
+                <property>
+                    <name>release</name>
+                </property>
+            </activation>
+            <properties>
+                <bintray.user.name>YOUR_BINTRAY_USERNAME</bintray.user.name>
+                <bintray.user.apikey>YOUR_BINTRAY_APIKEY</bintray.user.apikey>
+            </properties>
+
+        </profile>
+</profiles>
+```
+
 # How to sync with maven central
 
 TODO
