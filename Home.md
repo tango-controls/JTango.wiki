@@ -131,7 +131,9 @@ Iterate over each package (7 in total) and perform Maven Central:
 ![](images/sync_2.png)
 
 For this you will need to provide your sonatype user name and password. 
-To get one submit please register in sonatype JIRA: [link](https://issues.sonatype.org/browse/OSSRH-30894?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel). 
+To get one please:
+1. create a sonatype JIRA account: [link](https://issues.sonatype.org).
+2. create an issue in similar to [this one](https://issues.sonatype.org/projects/OSSRH/issues/OSSRH-50612) in [OSSRH JIRA Project](https://issues.sonatype.org/projects/OSSRH) with a description like "_Please allow my user to publish tango-controls.org artifacts_". The already allowed maintainers will comment and the administrator will grant you the privileges to publish tango-controls artifacts on MAVEN Central.
 
 The _Good_ response looks like this:
 
