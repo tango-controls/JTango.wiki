@@ -12,7 +12,7 @@ There is no need to do anything extra - maven resolves dependencies by its own. 
     <profiles>
         <profile>
             <repositories>
-                <repository>
+                releae_1<repository>
                     <snapshots>
                         <enabled>false</enabled>
                     </snapshots>
@@ -99,22 +99,25 @@ To correctly upload the file make sure that ${bintray.user.name} and ${bintray.u
 
 Since [#68](https://github.com/tango-controls/JTango/issues/68) to perform a release one just need to tag this repo:
 
-TODO screen shot
+![](images/release_1.png)
 
-Once tag has been set [Travis](https://travis-ci.org/tango-controls/JTango) starts a build sequence. In the deploy artifacts stage it will perform `maven deploy -Prelease` to deploy artifacts to [bintray](https://bintray.com/tango-controls/jtango) and will upload JTango fat jar to GitHub release.
+Once tag has been set [Travis](https://travis-ci.org/tango-controls/JTango) starts a build sequence. In the deploy artifacts stage it will perform `maven deploy -Prelease` to deploy artifacts to [bintray](https://bintray.com/tango-controls/jtango) and will upload JTango fat jar to GitHub release. It will also increment the version and commit it into main branch:
+
+![](images/release_5.png)
 
 Validate everything i.e. bintray has *.pom, *.jar, *-sources.jar and *-javadoc.jar files for each package:
 
-TODO print screen
+![](images/release_2.png)
 
 JTango fat jar has been uploaded:
 
-TODO print screen
+![](images/release_3.png)
 
 Edit release and hit publish button:
 
-TODO print screen
+![](images/release_4.png)
 
+Now new release is ready to be synced with maven central.
 
 # How to sync with maven central
 
