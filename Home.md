@@ -42,7 +42,7 @@ To install a package into a local maven repo (`$HOME/.m2/repository` by default)
 
 To build a multi module project execute the commands mentioned above in the root of the project. Each module can be build and/or installed independently, using commands mentioned above in the corresponding module directory.
 
-# How to release
+# How to release OUTDATED!!! SEE BELOW...
 
 To perform release you must have write permission on tango-controls/REPO and your ssh key uploaded to github (profile->settings->ssh and gpg keys).
 
@@ -66,7 +66,7 @@ Once this is checked execute `mvn release:perform`. This builds the jars and upl
 
 Go up `cd ..` and synchronize your local git repo with the origin: `git pull` or the upstream in case of fork (`git pull --rebase upstream master`)
 
-## Uploading JTango fat jar
+## Uploading JTango fat jar OUTDATED!!! SEE BELOW...
 
 JTango has a module (assembly) that aggregates all the other modules into a single fat jar.
 
@@ -94,6 +94,27 @@ To correctly upload the file make sure that ${bintray.user.name} and ${bintray.u
         </profile>
 </profiles>
 ```
+
+# Perform release by tagging this repo
+
+Since [#68](https://github.com/tango-controls/JTango/issues/68) to perform a release one just need to tag this repo:
+
+TODO screen shot
+
+Once tag has been set [Travis](https://travis-ci.org/tango-controls/JTango) starts a build sequence. In the deploy artifacts stage it will perform `maven deploy -Prelease` to deploy artifacts to [bintray](https://bintray.com/tango-controls/jtango) and will upload JTango fat jar to GitHub release.
+
+Validate everything i.e. bintray has *.pom, *.jar, *-sources.jar and *-javadoc.jar files for each package:
+
+TODO print screen
+
+JTango fat jar has been uploaded:
+
+TODO print screen
+
+Edit release and hit publish button:
+
+TODO print screen
+
 
 # How to sync with maven central
 
