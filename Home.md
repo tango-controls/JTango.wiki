@@ -119,13 +119,15 @@ Once tag has been set [Travis](https://travis-ci.org/tango-controls/JTango) star
 
 ![](images/release_5.png)
 
-Validate everything i.e. bintray has *.pom, *.jar, *-sources.jar and *-javadoc.jar files for each package:
+Validate everything:
+ 
+ 1. bintray has *.pom, *.jar, *-sources.jar and *-javadoc.jar files for each package:
 
-![](images/release_2.png)
+    ![](images/release_2.png)
 
-JTango fat jar has been uploaded:
+ 2. JTango fat jar has been uploaded:
 
-![](images/release_3.png)
+    ![](images/release_3.png)
 
 Edit release and hit publish button:
 
