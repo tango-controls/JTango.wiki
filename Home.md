@@ -101,6 +101,12 @@ Since [#68](https://github.com/tango-controls/JTango/issues/68) to perform a rel
 
 ![](images/release_1.png)
 
+Set new version:
+
+![](images/release_6.png)
+
+The version should be only numeric e.g. `9.5.17`. Typically the version is what is in `parent/pom.xml#version` without `-SNAPSHOT`.
+
 Once tag has been set [Travis](https://travis-ci.org/tango-controls/JTango) starts a build sequence. In the deploy artifacts stage it will perform `maven deploy -Prelease` to deploy artifacts to [bintray](https://bintray.com/tango-controls/jtango) and will upload JTango fat jar to GitHub release. It will also increment the version and commit it into main branch:
 
 ![](images/release_5.png)
