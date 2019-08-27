@@ -42,6 +42,7 @@ To install a package into a local maven repo (`$HOME/.m2/repository` by default)
 
 To build a multi module project execute the commands mentioned above in the root of the project. Each module can be build and/or installed independently, using commands mentioned above in the corresponding module directory.
 
+# How to release
 
 <details><summary>OUTDATED! How to release using maven:release plugin</summary>
 <p>
@@ -102,7 +103,7 @@ To correctly upload the file make sure that ${bintray.user.name} and ${bintray.u
 </p>
 </details>
 
-# Perform release by tagging this repo
+## Release by tagging this repo
 
 Since [#68](https://github.com/tango-controls/JTango/issues/68) to perform a release one just need to tag this repo:
 
