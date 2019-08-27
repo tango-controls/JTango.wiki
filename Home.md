@@ -42,7 +42,11 @@ To install a package into a local maven repo (`$HOME/.m2/repository` by default)
 
 To build a multi module project execute the commands mentioned above in the root of the project. Each module can be build and/or installed independently, using commands mentioned above in the corresponding module directory.
 
-# How to release OUTDATED!!! SEE BELOW...
+
+<details><summary>OUTDATED! How to release using maven:release plugin</summary>
+<p>
+
+## How to release using maven:release plugin
 
 To perform release you must have write permission on tango-controls/REPO and your ssh key uploaded to github (profile->settings->ssh and gpg keys).
 
@@ -66,7 +70,7 @@ Once this is checked execute `mvn release:perform`. This builds the jars and upl
 
 Go up `cd ..` and synchronize your local git repo with the origin: `git pull` or the upstream in case of fork (`git pull --rebase upstream master`)
 
-## Uploading JTango fat jar OUTDATED!!! SEE BELOW...
+## Uploading JTango fat jar
 
 JTango has a module (assembly) that aggregates all the other modules into a single fat jar.
 
@@ -94,6 +98,9 @@ To correctly upload the file make sure that ${bintray.user.name} and ${bintray.u
         </profile>
 </profiles>
 ```
+
+</p>
+</details>
 
 # Perform release by tagging this repo
 
