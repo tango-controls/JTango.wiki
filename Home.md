@@ -133,6 +133,14 @@ Edit release and hit publish button:
 
 ![](images/release_4.png)
 
+Update Javadoc links in README.md:
+
+```
+[![Javadocs](https://www.javadoc.io/badge/org.tango-controls/JTangoServer/9.5.17.svg?color=yellowgreen&label=JTangoServer)](https://www.javadoc.io/doc/org.tango-controls/JTangoServer/9.5.17)
+/-------------------------------------------------------------------------^
+/--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------^
+```
+
 Now new release is ready to be synced with maven central.
 
 # How to sync with maven central
